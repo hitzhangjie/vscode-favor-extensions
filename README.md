@@ -143,6 +143,7 @@
 - [Workspace Terminals](https://github.com/jscheffner/vscode-workspace-terminals) - 在多根工作区中管理终端配置，自动启动预设的终端会话。
 - [Paste Image from local pc](https://github.com/dzylikecode/Inspire-VSCodeExt-Paste-Image) - 在 Markdown 等文件中直接粘贴剪贴板图片，自动保存并插入引用路径。
 - [CompareIt](https://marketplace.visualstudio.com/items?itemName=in4margaret.compareit) - 增强型文件对比工具，支持差异高亮和导航。
+- [VS Code Counter](https://github.com/uctakeoff/vscode-counter) - 统计项目代码行数、注释行数、空白行数，支持多语言分类汇总，快速了解代码库规模。
 
 ## Protobuf
 
